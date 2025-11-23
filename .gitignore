@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data
+data/*.csv
+results/*/raw/*
+results/*/graphs/*
+results/*/heatmaps/*
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+
+# OS files
+.DS_Store
+
+# Temporary
+tmp/
